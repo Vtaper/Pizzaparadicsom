@@ -37,7 +37,6 @@ a{color:#C7321A;text-decoration:none}a:hover{color:#9E2512}
 .pp-hero2{background:#1F1A17 url(hero-mobile.jpg) 70% 100% / cover no-repeat !important}
 .pp-hero2in{padding:32px 20px 0 !important;min-height:max(calc(100svh - 64px),680px);box-sizing:border-box}
 .pp-hero2shade{background:linear-gradient(180deg,rgba(20,14,10,.55) 0%,rgba(20,14,10,.25) 40%,rgba(20,14,10,0) 55%) !important}
-.pp-hero2img{display:none !important}
 .pp-hero2 [data-hero="3"],.pp-hero2 [data-hero="5"]{display:none !important}
 .pp-hero2 .pp-hero-cta{margin-top:22px !important}
 .pp-hero2 .pp-hero-h{font-size:46px !important;letter-spacing:-1.4px !important}
@@ -115,9 +114,6 @@ a{color:#C7321A;text-decoration:none}a:hover{color:#9E2512}
 </header>
 
 <section id="top" class="pp-hero2" style="position: relative; color: #FFF8EE; overflow: hidden; background: #1F1A17 url(hero-desktop.jpg) 100% 50% / cover no-repeat">
-<video class="pp-hero2img" autoplay muted loop playsinline preload="auto" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 100% 50%">
-<source media="(min-width: 761px)" src="hero-desktop.mp4" type="video/mp4">
-</video>
 <div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(90deg, rgba(20,14,10,.6) 0%, rgba(20,14,10,.3) 40%, rgba(20,14,10,0) 58%)" class="pp-hero2shade"></div>
 <div class="pp-hero2in" style="position: relative; max-width: 1200px; margin: 0 auto; padding: 96px 24px 120px">
 <div style="max-width: 560px">
@@ -604,6 +600,4 @@ class Component extends DCLogic {
   }
 }
 
-T=document.getElementById("t");C=new Component({});render();</script><script>(function(){function go(){document.querySelectorAll('video.pp-hero2img').forEach(function(v){if(getComputedStyle(v).display==='none')return;v.muted=true;v.defaultMuted=true;if(v.paused){var p=v.play();if(p&&p.catch)p.catch(function(){});}});}
-if(document.readyState!=='loading')go();else document.addEventListener('DOMContentLoaded',go);window.addEventListener('load',go);setTimeout(go,800);setTimeout(go,2500);})();</script>
-</body></html>
+T=document.getElementById("t");C=new Component({});render();</script></body></html>
