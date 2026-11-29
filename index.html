@@ -31,12 +31,15 @@ a{color:#C7321A;text-decoration:none}a:hover{color:#9E2512}
 @keyframes ppLive{0%{box-shadow:0 0 0 0 rgba(76,196,106,.55)}70%{box-shadow:0 0 0 9px rgba(76,196,106,0)}100%{box-shadow:0 0 0 0 rgba(76,196,106,0)}}
 .pp-live{animation:ppLive 2s infinite}
 .pp-popstrip::-webkit-scrollbar,.pp-gal::-webkit-scrollbar{height:0}
-@media (min-width:761px){.pp-hero2img{left:auto !important;width:52% !important;object-position:50% 70% !important;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 22%);mask-image:linear-gradient(90deg,transparent 0,#000 22%)}.pp-hero2shade{background:radial-gradient(60% 70% at 85% 50%, rgba(217,58,30,.18), transparent 70%) !important}}
+@media (min-width:761px){.pp-hero2in{min-height:min(620px,78vh);display:flex;align-items:center}.pp-hero2in>div{width:100%}}
 @media (max-width:1000px){.pp-popstrip{grid-auto-columns:calc((100% - 32px) / 3) !important}}
 @media (max-width:760px){
-.pp-hero2in{padding:64px 20px 96px !important}
-.pp-hero2shade{background:linear-gradient(180deg,rgba(20,14,10,.35) 0%,rgba(20,14,10,.75) 45%,rgba(20,14,10,.95) 100%) !important}
-.pp-hero2img{object-position:50% 30% !important}
+.pp-hero2{background:#1F1A17 url(hero-mobile.jpg) 70% 100% / cover no-repeat !important}
+.pp-hero2in{padding:32px 20px 0 !important;min-height:max(calc(100svh - 64px),680px);box-sizing:border-box}
+.pp-hero2shade{background:linear-gradient(180deg,rgba(20,14,10,.55) 0%,rgba(20,14,10,.25) 40%,rgba(20,14,10,0) 55%) !important}
+.pp-hero2img{object-position:70% 100% !important}
+.pp-hero2 [data-hero="3"],.pp-hero2 [data-hero="5"]{display:none !important}
+.pp-hero2 .pp-hero-cta{margin-top:22px !important}
 .pp-hero2 .pp-hero-h{font-size:46px !important;letter-spacing:-1.4px !important}
 .pp-hero-p{font-size:16px !important}
 .pp-hero-cta a{flex:1;justify-content:center;text-align:center}
@@ -111,9 +114,12 @@ a{color:#C7321A;text-decoration:none}a:hover{color:#9E2512}
 </div>
 </header>
 
-<section id="top" class="pp-hero2" style="position: relative; color: #FFF8EE; overflow: hidden; background: #1F1A17">
-<img src="hely-hero-pizza.webp" alt="Pizza az étteremben, mécsessel az asztalon" class="pp-hero2img" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 60%">
-<div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(90deg, rgba(20,14,10,.94) 0%, rgba(20,14,10,.78) 42%, rgba(20,14,10,.25) 75%, rgba(20,14,10,.1) 100%)" class="pp-hero2shade"></div>
+<section id="top" class="pp-hero2" style="position: relative; color: #FFF8EE; overflow: hidden; background: #1F1A17 url(hero-desktop.jpg) 100% 50% / cover no-repeat">
+<video class="pp-hero2img" autoplay muted loop playsinline preload="auto" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 100% 50%">
+<source media="(max-width: 760px)" src="hero-mobile.mp4" type="video/mp4">
+<source src="hero-desktop.mp4" type="video/mp4">
+</video>
+<div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(90deg, rgba(20,14,10,.6) 0%, rgba(20,14,10,.3) 40%, rgba(20,14,10,0) 58%)" class="pp-hero2shade"></div>
 <div class="pp-hero2in" style="position: relative; max-width: 1200px; margin: 0 auto; padding: 96px 24px 120px">
 <div style="max-width: 560px">
 <div data-hero="1" style="display: inline-flex; gap: 10px; align-items: center; background: rgba(255,255,255,.1); backdrop-filter: blur(6px); padding: 8px 14px; border-radius: 999px; font-size: 13px; font-weight: 600; color: #FFF8EE">
