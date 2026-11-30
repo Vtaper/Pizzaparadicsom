@@ -96,7 +96,10 @@ body.menu-open .mnav{display:flex}
 .status strong{color:var(--light2);font-weight:600}
 .hero .ctas{display:flex;gap:12px;margin-top:36px;flex-wrap:wrap}
 .hero-r{position:relative;margin:0}
-.hero-r img{width:100%;height:100%;object-fit:cover;border-radius:6px}
+.hero-r{min-height:0;border-radius:6px;overflow:hidden}
+.hero-r picture{position:absolute;inset:0}
+.hero-r img{width:100%;height:100%;object-fit:cover;object-position:50% 78%;border-radius:6px}
+@media (max-width:900px){.hero-r img{object-position:72% 50%}}
 .hero-r figcaption{position:absolute;left:16px;bottom:14px;font-size:13.5px;color:rgba(255,251,245,.85);text-shadow:0 1px 8px rgba(0,0,0,.6)}
 
 /* menu */
@@ -368,7 +371,7 @@ body.has-cart .ftr{padding-bottom:100px}
       <p class="status" id="status" aria-live="polite">Nyitva vagyunk.</p>
       <div class="ctas"><a class="btn btn-red" href="#etlap" id="heroCta">Étlap és rendelés</a><a class="btn btn-out" href="tel:+36204301010"><svg class="ico"><use href="#i-phone"/></svg>+36 20 430 1010</a></div>
     </div>
-    <figure class="hero-r"><img src="hely-este.webp" alt="A Pizza Paradicsom fényfüzéres fapavilonja este a Vörösvári úton" fetchpriority="high"><figcaption>Így néz ki a pavilon este</figcaption></figure>
+    <figure class="hero-r"><picture><source media="(max-width:900px)" srcset="hero-desktop.jpg"><img src="hero-mobile.jpg" alt="Szalámis pizza, egy szeletet épp kiemelnek, a sajt nyúlik, mellette piros gyertya" fetchpriority="high"></picture></figure>
   </div>
 </section>
 
