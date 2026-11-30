@@ -5,7 +5,7 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Pizza Paradicsom – pizzéria és házias konyha, Óbuda, 0–24</title>
-<meta name="description" content="Pizzák három méretben, levesek, frissensültek, főzelékek és desszertek. Online rendelés, kiszállítás a III. kerületben és Ürömön. Az étterem éjjel-nappal nyitva.">
+<meta name="description" content="Pizzák három méretben, levesek, frissensültek, főzelékek és desszertek. Rendelés telefonon és online 10:00–21:45, kiszállítás a III. kerületben és Ürömön. Az étterem éjjel-nappal nyitva.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -58,7 +58,6 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .btn-red{background:var(--red);color:#fff}.btn-red:hover{background:var(--red2)}
 .btn-ghost{border:1px solid currentColor}
 .btn-light{color:#fff;border:1px solid rgba(255,255,255,.45)}.btn-light:hover{background:#fff;color:var(--ink);border-color:#fff}
-.btn-ink{background:var(--ink);color:var(--paper)}.btn-ink:hover{background:#000}
 .btn-line{border:1px solid var(--line);background:var(--card)}.btn-line:hover{border-color:var(--ink)}
 .link{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:15px;border-bottom:1px solid currentColor;padding-bottom:3px}
 .link:hover{color:var(--red)}
@@ -114,11 +113,7 @@ body.menu-open .hdr{background:var(--paper);color:var(--ink);box-shadow:0 1px 0 
 .fact b{display:block;font:500 19px/1.2 var(--serif)}
 .fact span{font-size:13.5px;color:rgba(255,255,255,.66)}
 
-/* intro (Seppe) */
-.intro .wrap{display:grid;grid-template-columns:1.5fr 1fr;gap:96px;align-items:start}
-.intro h2{margin:18px 0 28px}
-.intro .lead+.lead{margin-top:18px}
-.intro .ctas{display:flex;gap:28px;margin-top:36px;flex-wrap:wrap}
+/* info list */
 .info{border-top:1px solid var(--ink)}
 .info>div{padding:24px 0;border-bottom:1px solid var(--line)}
 .info h3{font:italic 400 22px/1 var(--serif);color:var(--red);margin:0 0 12px}
@@ -127,7 +122,7 @@ body.menu-open .hdr{background:var(--paper);color:var(--ink);box-shadow:0 1px 0 
 .info .row span{color:var(--muted)}
 
 /* popular pizzas */
-.pop{background:var(--paper2)}
+.pop{background:var(--paper2);padding:88px 0 96px}
 .sizes{display:inline-flex;gap:6px;padding:5px;border-radius:999px;background:var(--card);border:1px solid var(--line)}
 .sizes button{height:38px;padding:0 16px;border-radius:999px;font-size:14px;font-weight:600;color:var(--muted);transition:background .2s,color .2s}
 .sizes button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
@@ -142,8 +137,8 @@ body.menu-open .hdr{background:var(--paper);color:var(--ink);box-shadow:0 1px 0 
 .pfoot{display:flex;align-items:center;justify-content:space-between;padding-top:16px;border-top:1px solid var(--line)}
 .price{font:500 20px/1 var(--serif);white-space:nowrap}
 .rate{font-size:12.5px;color:var(--muted);margin-top:6px;display:block}
-.add{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:var(--paper);flex:none;transition:background .2s,transform .15s}
-.add:hover{background:var(--red)}
+.add{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--red);color:#fff;flex:none;transition:background .2s,transform .15s}
+.add:hover{background:var(--red2)}
 .add:active{transform:scale(.9)}
 .add.ok{background:#2F6B3A}
 .add .ico{width:18px;height:18px;stroke-width:2.2}
@@ -160,7 +155,7 @@ body.menu-open .hdr{background:var(--paper);color:var(--ink);box-shadow:0 1px 0 
 .hcard .cap .price{color:#fff;font-size:20px}
 
 /* menu */
-.menu{padding-top:120px}
+.menu{padding:96px 0 120px}
 .tabs-wrap{position:sticky;top:var(--hh);z-index:20;background:rgba(246,240,230,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line);margin-bottom:48px}
 .tabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:14px 0;-webkit-mask:linear-gradient(90deg,#000 92%,transparent);mask:linear-gradient(90deg,#000 92%,transparent)}
 .tabs::-webkit-scrollbar{display:none}
@@ -195,12 +190,28 @@ body.menu-open .hdr{background:var(--paper);color:var(--ink);box-shadow:0 1px 0 
 .item .meta{margin-top:6px;font-size:12px;color:#8F8479;display:flex;gap:12px;flex-wrap:wrap}
 .item .meta .r{color:#2F6B3A;font-weight:600}
 .item .meta .new{color:var(--red);font-weight:600}
-.item .add{width:40px;height:40px;background:transparent;color:var(--ink);border:1px solid var(--line)}
-.item .add:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
-.item .add.ok{background:#2F6B3A;color:#fff;border-color:#2F6B3A}
+.item .add{width:40px;height:40px}
 .menu-note{margin-top:48px;padding:24px 28px;border-radius:var(--r);background:var(--paper2);display:flex;gap:16px;align-items:flex-start;font-size:14.5px;color:var(--muted)}
 .menu-note .ico{color:var(--red);margin-top:2px}
 .menu-note b{color:var(--ink);font-weight:600}
+
+/* mobile category picker */
+.cgrid,.catbar{display:none}
+.ctile{display:flex;align-items:center;gap:10px;padding:8px 10px 8px 8px;min-height:58px;border-radius:14px;background:var(--card);border:1px solid var(--line);text-align:left;min-width:0;transition:background .2s,border-color .2s,color .2s}
+.ctile img{width:40px;height:40px;border-radius:50%;object-fit:cover;flex:none;background:var(--paper2)}
+.ctile span{display:flex;flex-direction:column;min-width:0}
+.ctile b{font-weight:600;font-size:13.5px;line-height:1.2;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.ctile small{font-size:12px;color:var(--muted)}
+.ctile[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.ctile[aria-pressed=true] small{color:rgba(246,240,230,.6)}
+.sh-shade{z-index:82}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:83;background:var(--paper);border-radius:22px 22px 0 0;padding:10px 20px 28px;max-height:82vh;overflow-y:auto;transform:translateY(102%);visibility:hidden;transition:transform .45s var(--ease),visibility .45s}
+body.sheet-open .sh-shade{opacity:1;visibility:visible}
+body.sheet-open .sheet{transform:none;visibility:visible}
+.sh-grip{width:40px;height:4px;border-radius:2px;background:var(--line);margin:0 auto 12px}
+.sh-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}
+.sh-head b{font:500 24px/1 var(--serif)}
+.sh-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 
 /* band */
 .band{position:relative;min-height:min(680px,80vh);display:grid;place-items:center;text-align:center;color:#fff;background:#120f0d url(hely-este.webp) center/cover no-repeat;isolation:isolate;padding:96px 24px}
@@ -325,11 +336,11 @@ body.cart-open .drawer{transform:none;visibility:visible}
 .hdr .tel{display:none}
 .hdr-r{margin-left:auto}
 .burger{display:flex}
-.intro .wrap,.rev .wrap{gap:56px}
+.rev .wrap{gap:56px}
 .items{column-gap:40px}
 }
 @media (max-width:900px){
-.intro .wrap,.rev .wrap,.contact .wrap,.place-grid{grid-template-columns:1fr}
+.rev .wrap,.contact .wrap,.place-grid{grid-template-columns:1fr}
 .pgrid,.hgrid{grid-template-columns:1fr 1fr}
 .items{grid-template-columns:1fr}
 .gal{grid-template-columns:repeat(3,1fr)}
@@ -338,7 +349,7 @@ body.cart-open .drawer{transform:none;visibility:visible}
 :root{--hh:64px}
 html{scroll-padding-top:calc(var(--hh) + 60px)}
 .wrap{padding:0 20px}
-.sec{padding:80px 0}.menu{padding-top:80px}
+.sec{padding:80px 0}.menu{padding:64px 0 80px}.pop{padding:64px 0 72px}
 .sec-head{flex-direction:column;align-items:flex-start;margin-bottom:32px}
 .center .sec-head{align-items:center}
 .hdr .btn{display:none}
@@ -360,7 +371,18 @@ html{scroll-padding-top:calc(var(--hh) + 60px)}
 .pgrid::-webkit-scrollbar,.hgrid::-webkit-scrollbar{display:none}
 .pcard{flex:0 0 76%;scroll-snap-align:start;padding:22px}
 .hcard{flex:0 0 76%;scroll-snap-align:start}
-.tabs-wrap{margin:0 -20px 32px;padding:0 20px}
+.tabs-wrap{margin:0 -20px 28px;padding:10px 20px}
+.tabs{display:none}
+.cgrid{display:grid;grid-auto-flow:column;grid-template-rows:repeat(2,auto);grid-auto-columns:minmax(168px,46%);gap:10px;overflow-x:auto;scrollbar-width:none;margin:0 -20px 16px;padding:0 20px 4px;scroll-snap-type:x proximity}
+.cgrid::-webkit-scrollbar{display:none}
+.cgrid .ctile{scroll-snap-align:start}
+.catbar{display:flex;width:100%;align-items:center;justify-content:space-between;height:52px;padding:0 8px 0 18px;border-radius:999px;background:var(--ink);color:var(--paper)}
+.catbar span{display:flex;flex-direction:column;align-items:flex-start;line-height:1.15}
+.catbar small{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:rgba(246,240,230,.6)}
+.catbar b{font-weight:600;font-size:15px}
+.catbar em{font-style:normal;display:flex;align-items:center;gap:6px;height:38px;padding:0 16px;border-radius:999px;background:rgba(246,240,230,.14);font-size:14px;font-weight:600}
+.catbar em .ico{width:16px;height:16px}
+#mtitle{scroll-margin-top:calc(var(--hh) + 84px)}
 .mtools{margin-bottom:24px}
 .mtools-r{width:100%;gap:10px}
 .sizes button{padding:0 13px}
@@ -381,7 +403,7 @@ html{scroll-padding-top:calc(var(--hh) + 60px)}
 .ftr .copy{justify-content:center;text-align:center}
 .mbar{display:block;position:fixed;left:12px;right:12px;bottom:12px;z-index:60;transform:translateY(150%);opacity:0;visibility:hidden;transition:transform .45s var(--ease),opacity .3s,visibility .3s}
 .mbar.on{transform:none;opacity:1;visibility:visible}
-body.cart-open .mbar,body.menu-open .mbar{opacity:0;visibility:hidden}
+body.cart-open .mbar,body.menu-open .mbar,body.sheet-open .mbar{opacity:0;visibility:hidden}
 .mbar button{width:100%;height:58px;border-radius:999px;background:var(--red);color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 8px 0 24px;font-weight:600;font-size:15px;box-shadow:0 16px 36px -12px rgba(120,30,10,.55)}
 .mbar button em{font-style:normal;background:rgba(255,255,255,.18);border-radius:999px;height:42px;padding:0 18px;display:grid;place-items:center}
 .toast{bottom:84px}
@@ -437,7 +459,7 @@ body.has-cart .ftr{padding-bottom:110px}
   <div class="foot">
     <a class="btn btn-red" href="#etlap">Rendelés online</a>
     <a class="btn btn-line" href="tel:+36204301010"><svg class="ico"><use href="#i-phone"/></svg>+36 20 430 1010</a>
-    <p>Étterem: 0–24 · Online rendelés: 10:00–21:45</p>
+    <p>Étterem: 0–24 · Rendelés (telefon és online): 10:00–21:45</p>
   </div>
 </nav>
 
@@ -446,8 +468,8 @@ body.has-cart .ftr{padding-bottom:110px}
   <div class="wrap">
     <div class="hero-in">
       <div class="open"><span class="dot"></span>Most is nyitva · éjjel-nappal, 0–24</div>
-      <h1>Hajnali kettőkor is van <em>pizza.</em></h1>
-      <p>Óbuda non-stop pizzériája a Vörösvári úton. Pizza három méretben, levesek, frissensültek és házias főzelékek, a nap bármelyik órájában.</p>
+      <h1>Hajnali kettőkor<br>is van <em>pizza.</em></h1>
+      <p>Óbuda non-stop pizzériája a Vörösvári úton: pizza három méretben, levesek, frissensültek és házias főzelékek. Az étterem éjjel-nappal nyitva, rendelni telefonon és online 10:00–21:45 között tudsz.</p>
       <div class="ctas">
         <a class="btn btn-red" href="#etlap">Étlap és rendelés</a>
         <a class="btn btn-light" href="tel:+36204301010"><svg class="ico"><use href="#i-phone"/></svg>Hívás</a>
@@ -456,31 +478,14 @@ body.has-cart .ftr{padding-bottom:110px}
   </div>
   <div class="facts">
     <div class="wrap">
-      <div class="fact"><svg class="ico"><use href="#i-clock"/></svg><div><b>Nyitva 0–24</b><span>Rendelés 10:00–21:45</span></div></div>
+      <div class="fact"><svg class="ico"><use href="#i-clock"/></svg><div><b>Étterem 0–24</b><span>Rendelés 10:00–21:45</span></div></div>
       <div class="fact"><svg class="ico"><use href="#i-truck"/></svg><div><b>~70 perc</b><span>Kiszállítás 400 Ft-tól</span></div></div>
       <div class="fact"><svg class="ico"><use href="#i-star"/></svg><div><b>4,4 ★ Google</b><span>4 100+ értékelés</span></div></div>
     </div>
   </div>
 </section>
 
-<section class="sec intro">
-  <div class="wrap">
-    <div class="rv">
-      <span class="eyebrow">Üdv a Paradicsomban</span>
-      <h2 class="h2">Pizzéria és házias konyha, <span class="it">sosem zárunk be.</span></h2>
-      <p class="lead">Fapavilon és téglafalas belső terem a Vörösvári úton, ahol a pizza mellett húsleves, rántott csirke és lencsefőzelék is kerül az asztalra. Nappal ebéd, este vacsora, hajnalban mentőöv.</p>
-      <p class="lead">Rendelj online, és a III. kerületbe, a XIII. kerület egy részére vagy Ürömre visszük.</p>
-      <div class="ctas"><a class="link" href="#etlap">Étlap <svg class="ico"><use href="#i-right"/></svg></a><a class="link" href="#hely">A hely <svg class="ico"><use href="#i-right"/></svg></a></div>
-    </div>
-    <div class="info rv">
-      <div><h3>Cím</h3><p>1035 Budapest, Vörösvári út 13.<br><span style="color:var(--muted)">Óbuda, a Flórián tér közelében</span></p></div>
-      <div><h3>Nyitvatartás</h3><div class="row"><span>Étterem</span>0–24, minden nap</div><div class="row"><span>Online rendelés</span>10:00–21:45</div></div>
-      <div><h3>Kiszállítás</h3><div class="row"><span>III. ker. és XIII. ker. egy része</span>400 Ft</div><div class="row"><span>Üröm</span>700 Ft</div></div>
-    </div>
-  </div>
-</section>
-
-<section class="sec pop center" id="kedvencek">
+<section class="pop center" id="kedvencek">
   <div class="wrap">
     <div class="sec-head rv">
       <div><span class="eyebrow">Kedvencek</span><h2 class="h2">A legtöbbet rendelt <span class="it">pizzák</span></h2></div>
@@ -490,23 +495,15 @@ body.has-cart .ftr{padding-bottom:110px}
   </div>
 </section>
 
-<section class="sec" id="hazias">
-  <div class="wrap">
-    <div class="sec-head rv">
-      <div><span class="eyebrow">Nem csak pizza</span><h2 class="h2">Házias <span class="it">kedvencek</span></h2></div>
-      <a class="link" href="#etlap" data-cat="frissen">Frissensültek az étlapon <svg class="ico"><use href="#i-right"/></svg></a>
-    </div>
-    <div class="hgrid" id="hgrid"></div>
-  </div>
-</section>
-
 <section class="menu" id="etlap">
   <div class="wrap">
     <div class="sec-head rv">
       <div><span class="eyebrow">Étlap</span><h2 class="h2">Mit ennél <span class="it">ma?</span></h2></div>
       <span style="color:var(--muted);font-size:14.5px" id="mcount"></span>
     </div>
-    <div class="tabs-wrap"><div class="tabs" role="tablist" aria-label="Étlap kategóriák" id="tabs"></div></div>
+    <div class="cgrid" id="cgrid" aria-label="Étlap kategóriák"></div>
+    <div class="tabs-wrap"><div class="tabs" role="tablist" aria-label="Étlap kategóriák" id="tabs"></div>
+      <button type="button" class="catbar" data-open-sheet aria-haspopup="dialog"><span><small>Kategória</small><b id="catbarT"></b></span><em>Váltás <svg class="ico"><use href="#i-down"/></svg></em></button></div>
     <div class="mtools">
       <h3 class="h3" id="mtitle"></h3>
       <div class="mtools-r">
@@ -526,7 +523,17 @@ body.has-cart .ftr{padding-bottom:110px}
   </div>
 </section>
 
-<section class="band" style="margin-top:120px">
+<section class="sec" id="hazias">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div><span class="eyebrow">Nem csak pizza</span><h2 class="h2">Házias <span class="it">kedvencek</span></h2></div>
+      <a class="link" href="#etlap" data-cat="frissen">Frissensültek az étlapon <svg class="ico"><use href="#i-right"/></svg></a>
+    </div>
+    <div class="hgrid" id="hgrid"></div>
+  </div>
+</section>
+
+<section class="band">
   <div class="rv">
     <span class="eyebrow">A hely</span>
     <h2>Ahol sosem kapcsolják le a villanyt</h2>
@@ -574,12 +581,14 @@ body.has-cart .ftr{padding-bottom:110px}
       <span class="eyebrow">Kapcsolat</span>
       <h2 class="h2">Gyere be, <span class="it">vagy hívj.</span></h2>
       <div class="info">
-        <div><h3>Cím</h3><p>1035 Budapest, Vörösvári út 13.</p></div>
+        <div><h3>Cím</h3><p>1035 Budapest, Vörösvári út 13.<br><span style="color:var(--muted)">Óbuda, a Flórián tér közelében</span></p></div>
+        <div><h3>Nyitvatartás</h3><div class="row"><span>Étterem</span>0–24, minden nap</div><div class="row"><span>Rendelés (telefon és online)</span>10:00–21:45</div></div>
+        <div><h3>Kiszállítás</h3><div class="row"><span>III. ker. és XIII. ker. egy része</span>400 Ft</div><div class="row"><span>Üröm</span>700 Ft</div><div class="row"><span>Kiszállítási idő</span>kb. 70 perc</div></div>
         <div><h3>Telefon</h3><p><a href="tel:+36204301010">+36 20 430 1010</a> · <a href="tel:+36304301010">+36 30 430 1010</a> · <a href="tel:+36704301010">+36 70 430 1010</a></p></div>
         <div><h3>E-mail</h3><p><a href="mailto:info@pizzaparadicsom.hu">info@pizzaparadicsom.hu</a></p></div>
       </div>
       <div class="ctas">
-        <a class="btn btn-ink" href="https://www.google.com/maps/search/?api=1&amp;query=Pizza+Paradicsom+V%C3%B6r%C3%B6sv%C3%A1ri+%C3%BAt+13+Budapest" target="_blank" rel="noopener">Útvonaltervezés</a>
+        <a class="btn btn-red" href="https://www.google.com/maps/search/?api=1&amp;query=Pizza+Paradicsom+V%C3%B6r%C3%B6sv%C3%A1ri+%C3%BAt+13+Budapest" target="_blank" rel="noopener">Útvonaltervezés</a>
         <a class="btn btn-line" href="tel:+36204301010"><svg class="ico"><use href="#i-phone"/></svg>Hívás</a>
       </div>
     </div>
@@ -591,9 +600,8 @@ body.has-cart .ftr{padding-bottom:110px}
   <div class="wrap">
     <a href="#top" class="logo"><svg><use href="#i-logo"/></svg><b>Pizza Paradicsom</b></a>
     <nav aria-label="Lábléc"><a href="#etlap">Étlap</a><a href="#kedvencek">Kedvencek</a><a href="#hely">A hely</a><a href="#ertekelesek">Értékelések</a><a href="#kapcsolat">Kapcsolat</a></nav>
-    <div class="tels"><span>1035 Budapest, Vörösvári út 13.</span><a href="tel:+36204301010">+36 20 430 1010</a><a href="mailto:info@pizzaparadicsom.hu">info@pizzaparadicsom.hu</a></div>
-    <div class="soc"><a href="https://www.facebook.com/pizzaparadicsom/" target="_blank" rel="noopener" aria-label="Facebook"><svg class="ico"><use href="#i-fb"/></svg></a><a href="mailto:info@pizzaparadicsom.hu" aria-label="E-mail"><svg class="ico"><use href="#i-mail"/></svg></a></div>
-    <div class="copy"><span>© 2026 Pizza Paradicsom · Étterem 0–24 · Online rendelés 10:00–21:45</span><span><a href="#kapcsolat">ÁSZF</a> · <a href="#kapcsolat">Adatvédelem</a></span></div>
+        <div class="soc"><a href="https://www.facebook.com/pizzaparadicsom/" target="_blank" rel="noopener" aria-label="Facebook"><svg class="ico"><use href="#i-fb"/></svg></a><a href="mailto:info@pizzaparadicsom.hu" aria-label="E-mail"><svg class="ico"><use href="#i-mail"/></svg></a></div>
+    <div class="copy"><span>© 2026 Pizza Paradicsom</span><span><a href="#kapcsolat">ÁSZF</a> · <a href="#kapcsolat">Adatvédelem</a></span></div>
   </div>
 </footer>
 
@@ -610,6 +618,8 @@ body.has-cart .ftr{padding-bottom:110px}
     <p class="pay">Készpénz, bankkártya, SZÉP-kártya (K&amp;H, MKB, OTP)</p>
   </div>
 </aside>
+<div class="shade sh-shade" data-close-sheet></div>
+<div class="sheet" role="dialog" aria-modal="true" aria-label="Kategóriák"><div class="sh-grip"></div><div class="sh-head"><b>Kategóriák</b><button class="x" type="button" data-close-sheet aria-label="Bezárás"><svg class="ico"><use href="#i-x"/></svg></button></div><div class="sh-grid" id="shgrid"></div></div>
 <div class="toast" role="status" aria-live="polite" id="toast"><span id="toastT"></span><button type="button" data-open-cart>Kosár</button></div>
 <div class="mbar" id="mbar"><button type="button" data-open-cart><span id="mbarT"></span><em>Kosár</em></button></div>
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Fotó nagyban"><button class="lx" aria-label="Bezárás">×</button><button class="lp" aria-label="Előző">‹</button><figure><img alt=""><figcaption></figcaption></figure><button class="ln" aria-label="Következő">›</button></div>
@@ -629,10 +639,7 @@ const SIZES=['22','30','45'];
 const POP=[
  ['Gladiátor pizza','ce31e05b1274d4fdd8ac25954e458a4d','sajtmártás, bacon, csirkemell, kolbász, sonka, füstölt sajt','95%',{22:4440,30:5380,45:8880}],
  ['Cannibál pizza','8abda402c999538a09dcc912da9f2b88','füstölt tarja, sonka, bacon, szalámi, sajt','93%',{22:3510,30:4220,45:7140}],
- ['Magyaros pizza','0bce38f58e6ead9764c9580b7a629d45','kolbász, bacon, lilahagyma, paprika, sajt','89%',{22:3270,30:3860,45:6670}],
- ['Hawaii pizza','bfb3603f780e399aa9e166298d2e1c69','sonka, ananász, sajt, paradicsomos alap','91%',{22:3270,30:3860,45:6670}],
- ['Juhtúrós pizza','86f9e2c1cdd130564992b82e335f37cb','fokhagymás-tejfölös alap, juhtúró, lilahagyma, kapor','97%',{22:3470,30:4160,45:7050}],
- ['4 sajtos pizza','2c43a5f37414766760a7e5f9ab992b11','füstölt sajt, parmezán, gorgonzola, paradicsom','90%',{22:3270,30:3860,45:6670}]
+ ['Magyaros pizza','0bce38f58e6ead9764c9580b7a629d45','kolbász, bacon, lilahagyma, paprika, sajt','89%',{22:3270,30:3860,45:6670}]
 ];
 const HOMEY=[
  ['Cordon Bleu','ba7332974463f2258cf0e75d5ba0a0f2',3980,'92% · 59 értékelés'],
@@ -675,7 +682,7 @@ function renderCart(){
   $('#dfoot').hidden=!q;
   $('#sub').textContent=ft(sub);$('#tot').textContent=ft(sub+400);
   $('#dbody').innerHTML=q?S.cart.map(c=>`<div class="ci">${c.img?`<img class="thumb" src="${c.img}" alt="">`:`<div class="thumb ini">${esc(c.name[0])}</div>`}<div><div class="ci-top"><span>${esc(c.name)}</span><button type="button" data-q="${esc(c.name)}" data-d="${-c.qty}">Törlés</button></div><div class="ci-bot"><div class="qty"><button type="button" aria-label="Kevesebb" data-q="${esc(c.name)}" data-d="-1">−</button><span>${c.qty}</span><button type="button" aria-label="Több" data-q="${esc(c.name)}" data-d="1">+</button></div><span class="price" style="font-size:17px">${ft(c.price*c.qty)}</span></div></div></div>`).join('')
-   :`<div class="empty"><div class="ring">${ico('cart')}</div><b>Még üres a kosarad</b><p>Válassz az étlapról, és itt összegyűjtjük.</p><a class="btn btn-ink" href="#etlap" data-close-cart>Étlap megnyitása</a></div>`;
+   :`<div class="empty"><div class="ring">${ico('cart')}</div><b>Még üres a kosarad</b><p>Válassz az étlapról, és itt összegyűjtjük.</p><a class="btn btn-red" href="#etlap" data-close-cart>Étlap megnyitása</a></div>`;
 }
 const openCart=()=>{document.body.classList.add('cart-open');document.body.classList.remove('menu-open');$('#burger').setAttribute('aria-expanded','false')};
 const closeCart=()=>document.body.classList.remove('cart-open');
@@ -698,7 +705,11 @@ function renderHomey(){
 /* --- menu --- */
 const clean=s=>s.replace(/­/g,'');
 const cnt=m=>m[3].reduce((t,g)=>t+g[1].length,0);
+const tile=m=>`<button type="button" class="ctile" data-cat="${m[0]}" aria-pressed="${m[0]===S.cat}">${m[2]?`<img src="${B(m[2])}" alt="" loading="lazy">`:''}<span><b>${clean(m[1])}</b><small>${cnt(m)} tétel</small></span></button>`;
 function renderTabs(){
+  $('#cgrid').innerHTML=MENU.map(tile).join('');
+  $('#shgrid').innerHTML=MENU.map(tile).join('');
+  $('#catbarT').textContent=clean((MENU.find(m=>m[0]===S.cat)||MENU[0])[1]);
   $('#tabs').innerHTML=MENU.map(m=>`<button type="button" role="tab" class="tab" data-cat="${m[0]}" aria-selected="${m[0]===S.cat}">${clean(m[1])}<small>${cnt(m)}</small></button>`).join('');
   $('#mcount').textContent=MENU.reduce((t,m)=>t+cnt(m),0)+' tétel, '+MENU.length+' kategóriában';
 }
@@ -723,7 +734,8 @@ function renderMenu(){
 }
 function pickCat(c,scroll){
   S.cat=c;renderTabs();renderSizes();renderMenu();
-  const t=$('.tab[aria-selected=true]');if(t)t.scrollIntoView({block:'nearest',inline:'center',behavior:'smooth'});
+  document.body.classList.remove('sheet-open');
+  const t=$('.tab[aria-selected=true]');if(t&&t.offsetParent)t.scrollIntoView({block:'nearest',inline:'center',behavior:'smooth'});
   if(scroll)$('#mtitle').scrollIntoView({behavior:'smooth',block:'start'});
 }
 
@@ -733,7 +745,9 @@ document.addEventListener('click',e=>{
   if(t.matches('[data-open-cart]')){e.preventDefault();openCart();return}
   if(t.matches('[data-close-cart]')){closeCart();if(t.tagName==='BUTTON')return}
   if(t.dataset.size){S.size=t.dataset.size;renderSizes();renderPop();renderMenu();return}
-  if(t.dataset.cat){const inMenu=t.classList.contains('tab');pickCat(t.dataset.cat,inMenu);return}
+  if(t.matches('[data-open-sheet]')){document.body.classList.add('sheet-open');return}
+  if(t.matches('[data-close-sheet]')){document.body.classList.remove('sheet-open');return}
+  if(t.dataset.cat){const inMenu=t.classList.contains('tab')||t.classList.contains('ctile');pickCat(t.dataset.cat,inMenu);return}
   if(t.dataset.add==='pop'){const [n,id,,,p]=POP[+t.dataset.i];add(n+' '+S.size+' cm',p[S.size],B(id),t);return}
   if(t.dataset.add==='m'){const v=VIS[+t.dataset.i];add(v.name,v.price,v.img,t);return}
   if(t.dataset.q){qty(t.dataset.q,+t.dataset.d);return}
@@ -741,7 +755,7 @@ document.addEventListener('click',e=>{
 });
 $('#sort').addEventListener('change',e=>{S.sort=e.target.value;renderMenu()});
 $('#burger').addEventListener('click',()=>{const o=document.body.classList.toggle('menu-open');$('#burger').setAttribute('aria-expanded',o);$('#burger').setAttribute('aria-label',o?'Menü bezárása':'Menü megnyitása')});
-document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeCart();document.body.classList.remove('menu-open')}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeCart();document.body.classList.remove('menu-open','sheet-open')}});
 
 /* header state */
 const hdr=$('#hdr'),hero=$('.hero');
