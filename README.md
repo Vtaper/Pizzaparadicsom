@@ -2,12 +2,11 @@
 
 Élő oldal (main): https://vtaper.github.io/Pizzaparadicsom/
 
-## `redesign` branch
+## `redesign-v2` branch
 
-Letisztított újratervezés: krémszínű papír háttér, egyetlen paradicsompiros kiemelő szín, Fraunces serif címsorok + Inter szövegtörzs, sok levegő.
+Karakteresebb irány, a frontend-design skill alapján. A hely lényege, hogy éjjel-nappal nyitva van, ezért a hero egy élő óra (budapesti idő). Alatta egy mondat megmondja, mit lehet most csinálni: rendelni (10:00–21:45, telefonon és online), vagy csak beülni.
 
-Statikus oldal, build és sablonmotor nélkül:
-- `index.html` – markup, CSS és sima JS egy fájlban. Az étlap adatai a `MENU` tömbben, a képhozzárendelés az `IMG` objektumban (ugyanaz az adat, mint a main branchen).
-- `fonts/` – saját hosztolt Fraunces és Inter (latin + latin-ext), nem kell Google Fonts.
-- A kosár a böngésző localStorage-ában marad meg újratöltés után is.
-- `*.webp` – ételfotók; a `cut-*` fájlok átlátszó hátterű kivágások.
+- Színek a helyszínből: éjkék (#15223A), fényfüzér-sárga (#F2C14E, csak az órán), paradicsompiros (#D62F1F, csak a fő gombokon), krétaszürke háttér (#ECEEEA), táblazöld (#23302B).
+- Betűk: Big Shoulders Display (címek, árak, óra) és Hanken Grotesk (szöveg), saját hosztolva a `fonts/` mappában.
+- Zárás után a kosár megmarad, a gomb „Rendelés 10:00-tól” feliratot kap.
+- `index.html`: markup, CSS és sima JS egy fájlban; az étlap adatai a `MENU`, a képek az `IMG` objektumban.
