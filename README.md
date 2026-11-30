@@ -1,8 +1,13 @@
 # Pizza Paradicsom – honlap prototípus
 
-Élő oldal: https://vtaper.github.io/Pizzaparadicsom/
+Élő oldal (main): https://vtaper.github.io/Pizzaparadicsom/
 
-Statikus oldal, build nélkül:
-- `index.html` – az egész oldal: a `<template id="t">` a markup, alatta a `Component` osztály `renderVals()` adja az adatokat (étlap a `MENU` tömbben), előtte egy kis renderelő (DCLogic), ami a `{{...}}`, `<sc-for>`, `<sc-if>` jelöléseket kezeli.
-- `*.webp` – ételfotók, a régi rendelőoldalról (m.ehenhalok.hu), feljavítva, négyzetesre vágva.
-- `hero-pizza.jpg`, `favicon.svg`.
+## `redesign` branch
+
+Letisztított újratervezés: krémszínű papír háttér, egyetlen paradicsompiros kiemelő szín, Fraunces serif címsorok + Inter szövegtörzs, sok levegő.
+
+Statikus oldal, build és sablonmotor nélkül:
+- `index.html` – markup, CSS és sima JS egy fájlban. Az étlap adatai a `MENU` tömbben, a képhozzárendelés az `IMG` objektumban (ugyanaz az adat, mint a main branchen).
+- `fonts/` – saját hosztolt Fraunces és Inter (latin + latin-ext), nem kell Google Fonts.
+- A kosár a böngésző localStorage-ában marad meg újratöltés után is.
+- `*.webp` – ételfotók; a `cut-*` fájlok átlátszó hátterű kivágások.
